@@ -1,6 +1,12 @@
 # Dashworld
 
-**In development** — a portrait 3D mobile endless runner built with Godot and GDScript.
+**Actively in development · approximately 50%**
+
+Dashworld is a 3D mobile endless runner currently approximately 50% through development. Core gameplay systems have been implemented, while map design, environments, visual assets and gameplay refinements remain in active development. All screenshots and gameplay footage represent a work-in-progress build and do not reflect the final product.
+
+**Estimated development milestone: 50%** — an owner estimate, not a measured completion guarantee.
+
+`██████████░░░░░░░░░░ 50%`
 
 **Developer:** Mohamad Syukri bin Mokhtar.
 
@@ -52,9 +58,13 @@ Existing character and animation resources are integrated into gameplay previews
 
 The environment and elevated-route images use inspection camera positions in an isolated copy of the current game. They show actual generated geometry, not normal player camera angles. Gameplay screenshots use the current animated preview. No AI-generated substitute imagery is used.
 
+Work-in-progress footage. Map design and visual environments are subject to change.
+
 ## Gameplay demonstration
 
 [Watch the 25-second gameplay demonstration](media/gameplay-demo.mp4)
+
+Work-in-progress footage. Map design and visual environments are subject to change.
 
 Recorded from the isolated current animated gameplay preview with scripted input following the generated route commands. It is an automated demonstration of actual game rendering and physics, not a human-play session. Video is silent and uses the engine's recorded 360×640 viewport at 60 FPS. Recording FPS is not a target-device performance benchmark.
 
